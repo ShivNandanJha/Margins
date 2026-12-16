@@ -65,7 +65,7 @@
           "widgets": [
             {
               "name": "Medium",
-              "label": "Margins \u00b7 Medium",
+              "label": "Margins · Medium",
               "description": "A rotating line with heart and next.",
               "minWidth": "250dp",
               "minHeight": "110dp",
@@ -78,7 +78,7 @@
             },
             {
               "name": "Large",
-              "label": "Margins \u00b7 Large",
+              "label": "Margins · Large",
               "description": "A statement piece with author and source.",
               "minWidth": "250dp",
               "minHeight": "250dp",
@@ -91,7 +91,7 @@
             },
             {
               "name": "Small",
-              "label": "Margins \u00b7 Small",
+              "label": "Margins · Small",
               "description": "One short line.",
               "minWidth": "110dp",
               "minHeight": "110dp",
@@ -105,6 +105,12 @@
           ]
         }
       ]
-    ]
+    ],
+    "owner": "shivnandan_12",
+    "extra": {
+      "eas": {
+        "projectId": "1dcc6117-a865-4109-b30c-3368f8e8263c"
+      }
+    }
   }
 }
